@@ -1,0 +1,13 @@
+langchain
+langgraph
+langchain-openai
+streamlit
+psycopg2-binary
+minio
+python-dotenv
+pandas
+sentence-transformers
+scikit-learn
+plotly
+requests
+python-telegram-bot
